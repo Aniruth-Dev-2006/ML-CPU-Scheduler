@@ -1,0 +1,12 @@
+services:
+  svce-server:
+    container_name: svce-server
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: svce-server:latest
+    env_file:
+      - ./server/.env
+    ports:
+      - "5000:5000"
+    restart: unless-stopped

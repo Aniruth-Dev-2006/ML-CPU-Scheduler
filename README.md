@@ -79,6 +79,31 @@ npm run dev
 
 Open `http://localhost:5173`
 
+## 5) Google OAuth 2.0 Setup (Passport)
+
+Add these in `server/.env`:
+
+```env
+CLIENT_URL=http://localhost:5173
+SESSION_SECRET=dev_session_secret_change_me
+GOOGLE_CLIENT_ID=<your_google_client_id>
+GOOGLE_CLIENT_SECRET=<your_google_client_secret>
+GOOGLE_CALLBACK_URL=http://localhost:5000/api/auth/google/callback
+AUTH_SUCCESS_URL=http://localhost:5173/app/scheduler
+AUTH_FAILURE_URL=http://localhost:5173/login?error=oauth_failed
+```
+
+Use this Authorized redirect URI in Google Cloud Console:
+
+`http://localhost:5000/api/auth/google/callback`
+
+OAuth endpoints:
+
+- `GET /api/auth/google`
+- `GET /api/auth/google/callback`
+- `GET /api/auth/me`
+- `POST /api/auth/logout`
+
 ## Main API Endpoints
 
 - `GET /api/health`

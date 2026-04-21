@@ -1,10 +1,11 @@
 @import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Syne:wght@600;700;800&family=Space+Mono:wght@400;700&display=swap");
 
 :root {
-  --text: #ecf3ff;
+  --text: #ececec;
   --display: "Syne", sans-serif;
   --sans: "Manrope", sans-serif;
   --mono: "Space Mono", monospace;
+  color-scheme: dark;
 }
 
 * {
@@ -22,9 +23,9 @@ body {
   color: var(--text);
   font-family: var(--sans);
   background:
-    radial-gradient(circle at 11% 8%, rgba(78, 115, 245, 0.45), transparent 32%),
-    radial-gradient(circle at 88% 12%, rgba(32, 181, 159, 0.26), transparent 34%),
-    linear-gradient(160deg, #030611 0%, #070c1b 52%, #0c1226 100%);
+    radial-gradient(circle at 14% -4%, rgba(16, 163, 127, 0.18), transparent 34%),
+    radial-gradient(circle at 90% 8%, rgba(255, 255, 255, 0.05), transparent 30%),
+    linear-gradient(180deg, #0a0a0a 0%, #111111 100%);
   background-attachment: fixed;
 }
 

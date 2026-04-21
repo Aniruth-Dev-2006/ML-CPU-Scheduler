@@ -1,0 +1,10 @@
+.git
+.venv
+client
+ml-service
+
+**/node_modules
+**/dist
+**/__pycache__
+**/.env
+*.log

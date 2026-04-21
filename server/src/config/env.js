@@ -17,4 +17,15 @@ export const config = {
   javaBinDir: process.env.JAVA_BIN_DIR ?? "../java-scheduler/bin",
   roundRobinQuantum: Math.max(1, toNumber(process.env.RR_QUANTUM, 2)),
   allowLiveCollector: process.env.ALLOW_LIVE_COLLECTOR !== "false",
+  clientUrl: process.env.CLIENT_URL ?? "http://localhost:5173",
+  sessionSecret: process.env.SESSION_SECRET ?? "dev_session_secret_change_me",
+  googleClientId: process.env.GOOGLE_CLIENT_ID ?? "",
+  googleClientSecret: process.env.GOOGLE_CLIENT_SECRET ?? "",
+  googleCallbackUrl:
+    process.env.GOOGLE_CALLBACK_URL ??
+    `http://localhost:${toNumber(process.env.PORT, 5000)}/api/auth/google/callback`,
+  authSuccessUrl:
+    process.env.AUTH_SUCCESS_URL ?? "http://localhost:5173/app/scheduler",
+  authFailureUrl:
+    process.env.AUTH_FAILURE_URL ?? "http://localhost:5173/login?error=oauth_failed",
 };
